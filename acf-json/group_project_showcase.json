@@ -1,0 +1,89 @@
+{
+    "key": "group_project_showcase",
+    "title": "Block · Project Showcase",
+    "fields": [
+        {
+            "key": "field_project_showcase_label",
+            "label": "Eyebrow Label",
+            "name": "label",
+            "type": "text",
+            "instructions": "Small label displayed above the heading.",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "40",
+                "class": "",
+                "id": ""
+            },
+            "placeholder": "Our Work",
+            "default_value": "",
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_project_showcase_title",
+            "label": "Heading",
+            "name": "title",
+            "type": "textarea",
+            "instructions": "Main headline for the slider.",
+            "required": 1,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "new_lines": "",
+            "rows": 2,
+            "placeholder": "Project showcase title",
+            "default_value": "",
+            "maxlength": ""
+        },
+        {
+            "key": "field_project_showcase_projects",
+            "label": "Projects",
+            "name": "projects",
+            "type": "relationship",
+            "instructions": "Select the Projects custom post entries that should appear in the slider.",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "post_type": [
+                "projects"
+            ],
+            "taxonomy": "",
+            "filters": [
+                "search",
+                "taxonomy"
+            ],
+            "elements": "",
+            "min": 0,
+            "max": 0,
+            "return_format": "object"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "block",
+                "operator": "==",
+                "value": "acf\/project-showcase"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "modified": 1763967765
+}
